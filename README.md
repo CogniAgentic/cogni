@@ -1,0 +1,2 @@
+# cogni
+Atomic agents
